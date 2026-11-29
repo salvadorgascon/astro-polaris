@@ -16,5 +16,8 @@ export default defineConfig({
   },
 
   adapter: vercel(),
-  integrations: [sitemap(), mdx()]
+  integrations: [sitemap(), mdx()],
+
+  // Siempre usar trailing slash en las URLs
+  trailingSlash: 'always',
 });
