@@ -5,9 +5,20 @@ import { ClientRouter } from 'astro:transitions';
 import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
 
+import { settings } from '@/config/settings.ts';
+
 import Favicon from '@/components/layout/Favicon.astro';
 
 import '@/styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+  appendSiteName?: boolean;
+}
+
+const { title, description, appendSiteName = true } = Astro.props;
+const pageTitle = appendSiteName ? `${title} - ${settings.siteName}` : title;
 ---
 <!doctype html>
 <html lang="es" class="scroll-smooth">
@@ -17,7 +28,8 @@ import '@/styles/global.css';
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Polaris</title>
+		<title>{pageTitle}</title>
+    <meta name="description" content={description} />
 		<Favicon />
 		<Font cssVariable="--font-display-family" preload />
 		<Font cssVariable="--font-body-family" preload />
