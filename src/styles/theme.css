@@ -2,4 +2,91 @@
   /* Fuentes globales */
   --font-display: var(--font-display-family), system-ui, -apple-system, 'Segoe UI', sans-serif;
   --font-body: var(--font-body-family), system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Color de contenido predeterminado: párrafos, etiquetas y contenido general */
+  --color-content: #222222;
+
+  /* Color de contenido atenuado: descripciones, metadatos y contenido complementario */
+  --color-content-muted: #6b6b6b;
+
+  /* Color de contenido destacado: encabezados, títulos y valores importantes */
+  --color-content-strong: #1a1a1a;
+
+  /* Color de texto interactivo: enlaces y acciones basadas en texto */
+  --color-content-link: #1f3d7a;
+
+  /* Texto interactivo destacado: enlaces resaltados o al pasar el cursor */
+  --color-content-link-emphasis: #162c5a;
+
+  /* Tono de marca más claro: fondos suaves */
+  --color-brand-50: #effbff;
+
+  /* Tono de marca muy claro: fondos sutiles */
+  --color-brand-100: #dff7ff;
+
+  /* Tono de marca claro: bordes suaves y detalles decorativos */
+  --color-brand-200: #b8efff;
+
+  /* Acento claro: bordes y acentos de poco énfasis */
+  --color-brand-300: #7de3ff;
+
+  /* Acento brillante: roles de acento suaves */
+  --color-brand-400: #36d0f5;
+
+  /* Color principal de marca: acento primario */
+  --color-brand-500: #00a9e0;
+
+  /* Acento oscuro: elementos de acento destacados */
+  --color-brand-600: #0088b8;
+
+  /* Acento más oscuro: elementos activos o presionados */
+  --color-brand-700: #006f96;
+
+  /* Tono de marca muy oscuro: elementos de acento intensos */
+  --color-brand-800: #005d7d;
+
+  /* Tono de marca profundo: elementos de acento de alto contraste */
+  --color-brand-900: #064d67;
+
+  /* Tono de marca más oscuro: contraste máximo */
+  --color-brand-950: #033246;
+
+  /* Acento principal: acciones primarias, resaltados y elementos de marca */
+  --color-accent: var(--color-brand-500);
+
+  /* Acento destacado: elementos de acento al pasar el cursor o resaltados */
+  --color-accent-emphasis: var(--color-brand-600);
+
+  /* Acento activo: elementos presionados, seleccionados o activos actualmente */
+  --color-accent-active: var(--color-brand-700);
+
+  /* Acento suave: bordes, fondos sutiles y detalles decorativos */
+  --color-accent-soft: var(--color-brand-400);
+
+  /* Fondo principal de la página */
+  --color-page: whitesmoke;
+
+  /* Superficie principal para áreas de contenido, paneles y contenedores */
+  --color-surface: whitesmoke;
+
+  /* Superficie alternativa para secciones diferenciadas visualmente */
+  --color-surface-alt: var(--color-brand-50);
+
+  /* Superficie suave para secciones de poco énfasis y áreas complementarias */
+  --color-surface-soft: var(--color-brand-100);
+
+  /* Roles de interfaz: acciones, estados, retroalimentación e insignias */
+  --color-primary: #1b84ff;
+  --color-secondary: #6b7280;
+  --color-success: #17c653;
+  --color-info: #7239ea;
+  --color-warning: #f6c000;
+  --color-danger: #f8285a;
+
+  --color-primary-soft: #e9f3ff;
+  --color-secondary-soft: #f1f1f4;
+  --color-info-soft: #f8f5ff;
+  --color-warning-soft: #fff8dd;
+  --color-danger-soft: #ffeef3;
+  --color-success-soft: #dfffea;
 }
