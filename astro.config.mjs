@@ -20,4 +20,10 @@ export default defineConfig({
 
   // Siempre usar trailing slash en las URLs
   trailingSlash: 'always',
+
+  // Configuración de imágenes
+  image: {
+    layout: 'constrained',
+    responsiveStyles: false,
+  },
 });
