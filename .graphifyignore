@@ -1,0 +1,10 @@
+node_modules/
+test-results/
+playwright-report/
+agents/
+.astro/
+.impeccable/
+.opencode/
+.vercel/
+.vscode/
+dist/
