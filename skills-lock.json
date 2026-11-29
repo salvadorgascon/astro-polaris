@@ -50,6 +50,13 @@
       "skillPath": ".agents/skills/impeccable/SKILL.md",
       "computedHash": "f67882e6c8a0707b0451dcf5e39ad8c592e04099987d5fc0fdbfca7e31752ae4"
     },
+    "seo": {
+      "source": "addyosmani/web-quality-skills",
+      "commit": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+      "sourceType": "github",
+      "skillPath": "skills/seo/SKILL.md",
+      "computedHash": "fa30e94756c5c40663f4527e8220a985393abbe3a6256e43d02589948027467e"
+    },
     "tailwind-design-system": {
       "source": "wshobson/agents",
       "commit": "c96b5f6552dba32e4492307493ee613581430715",
