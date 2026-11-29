@@ -171,6 +171,9 @@ pnpm-debug.log*
 .vercel
 .vercel/
 
+# Graphify output directory
+graphify-out/
+
 # Playwright
 /test-results/
 /playwright-report/
