@@ -7,6 +7,24 @@ npm create astro@latest -- --template basics
 
 > 🧑‍🚀 **¿Ya tienes experiencia?** Puedes borrar este archivo. ¡Que te diviertas!
 
+## ⚙️ Configuración del sitio
+
+### URL del sitio
+
+Antes de desplegar el sitio, sustituye `https://example.com` por la URL pública de tu proyecto en estos archivos:
+
+- `astro.config.mjs`, en la propiedad `site`. Astro la utiliza, entre otras cosas, para generar el sitemap.
+- `public/robots.txt`, en la URL del sitemap.
+- `src/config/settings.ts`, en la propiedad `url`, utilizada por la configuración del sitio.
+
+### Tipografías
+
+Actualmente, el sitio usa **Montserrat** para los títulos y **Inter** para el cuerpo del texto. Ambas fuentes están definidas en `astro.config.mjs`.
+
+### Colores
+
+Los colores del sitio están definidos en `src/styles/theme.css`.
+
 ## 🚀 Estructura del proyecto
 
 Dentro de tu proyecto de Astro encontrarás las siguientes carpetas y archivos:
