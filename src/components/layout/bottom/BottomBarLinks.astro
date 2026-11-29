@@ -1,5 +1,16 @@
 ---
+import { navigation } from '@/config/navigation';
 ---
 
 <div class="flex items-center gap-2">  
+  {Object.values(navigation.bottom).map((link, index) => (
+    <Fragment>
+      {index > 0 && <span aria-hidden="true">•</span>}
+      <span>
+        <a href={link.route} class="text-content-link hover:text-content-link-emphasis focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-content-link underline-offset-4 hover:underline">
+          {link.label}
+        </a>
+      </span>
+    </Fragment>
+  ))}
 </div>

@@ -1,7 +1,10 @@
 import type { NavigationLinks, NavigationMenu } from '@/config/types/navigation.types';
 import { routes } from '@/config/routes';
 
-const topLinks: NavigationLinks = {    
+const topLinks: NavigationLinks = {   
+  inicio: { 
+    label: "Inicio",
+    route: routes.inicio },
 };
 
 const desktopPrimaryLinks: NavigationMenu = {  
@@ -16,7 +19,10 @@ const mobilePrimaryLinks: NavigationMenu = {
     route: routes.inicio },
 };
 
-const bottomLinks: NavigationLinks = {    
+const bottomLinks: NavigationLinks = {   
+  inicio: { 
+    label: "Inicio",
+    route: routes.inicio }, 
 };
 
 export const navigation = {  
