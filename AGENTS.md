@@ -5,6 +5,14 @@
 - Los comentarios nuevos o modificados en los archivos deben escribirse en español.
 - Los nombres técnicos deben mantenerse en inglés, incluidos nombres de variables, funciones, componentes, clases, archivos y demás identificadores de código.
 
+## Stack y configuración
+
+- Aplicación web estática basada en **Astro 7**, TypeScript en modo estricto y Tailwind CSS 4.
+- El despliegue usa el adaptador de Vercel (`@astrojs/vercel`).
+- Las integraciones de Astro configuradas son MDX y sitemap; la configuración principal está en `astro.config.mjs`.
+- Usa el alias `@/` para las importaciones internas desde `src/`.
+- El proyecto requiere Node.js `>=22.23.4`.
+
 ## Desarrollo
 
 Al iniciar el servidor de desarrollo, usa el modo en segundo plano:
