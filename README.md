@@ -11,7 +11,7 @@ npm create astro@latest -- --template basics
 
 ### Nombre del proyecto
 
-Actualiza el nombre del proyecto en `package.json`. En `src/config/settings.ts` también puedes modificar el nombre del sitio (`siteName`) y su descripción (`description`).
+Actualiza el nombre del proyecto en `package.json`. También debes actualizar el nombre del sitio (`siteName`) y su descripción (`description`) en `src/config/settings.ts`.
 
 ### URL del sitio
 
