@@ -2,6 +2,9 @@
 import { Font } from 'astro:assets';
 import { ClientRouter } from 'astro:transitions';
 
+import Analytics from '@vercel/analytics/astro';
+import SpeedInsights from '@vercel/speed-insights/astro';
+
 import '@/styles/global.css';
 ---
 <!doctype html>
@@ -15,6 +18,8 @@ import '@/styles/global.css';
 		<title>Astro Basics</title>
 		<Font cssVariable="--font-display-family" preload />
 		<Font cssVariable="--font-body-family" preload />
+		<Analytics />
+		<SpeedInsights />
 		<ClientRouter fallback="animate" />
 	</head>
 	<body>
