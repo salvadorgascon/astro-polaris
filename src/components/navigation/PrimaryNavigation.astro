@@ -1,0 +1,58 @@
+---
+---
+<nav aria-label="Navegación principal" class="hidden lg:block" data-primary-navigation>
+  <ul class="flex flex-wrap items-center justify-end gap-x-8 gap-y-3">    
+  </ul>
+</nav>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-primary-navigation]').forEach((nav) => {
+    const items = Array.from(nav.querySelectorAll<HTMLElement>('[data-navigation-item]'));
+    const close = (item: HTMLElement, restoreFocus = false) => {
+      const link = item.querySelector<HTMLAnchorElement>('a');
+      const menu = item.querySelector<HTMLUListElement>('ul');
+      if (!link || !menu) return;
+      if (restoreFocus) link.focus();
+      menu.hidden = true;
+      link.setAttribute('aria-expanded', 'false');
+    };
+
+    items.forEach((item) => {
+      const link = item.querySelector<HTMLAnchorElement>('a');
+      const menu = item.querySelector<HTMLUListElement>('ul');
+      if (!link || !menu) return;
+      const open = () => {
+        items.forEach((other) => {
+          if (other !== item) close(other);
+        });
+        menu.hidden = false;
+        link.setAttribute('aria-expanded', 'true');
+        menu.style.left = '0px';
+        const bounds = menu.getBoundingClientRect();
+        const adjustment = Math.min(0, window.innerWidth - 16 - bounds.right);
+        menu.style.left = `${adjustment}px`;
+      };
+      item.addEventListener('mouseenter', open);
+      item.addEventListener('focusin', open);
+      item.addEventListener('mouseleave', () => {
+        if (!item.contains(document.activeElement)) close(item);
+      });
+      item.addEventListener('focusout', (event) => {
+        if (!item.contains(event.relatedTarget as Node | null) && !item.matches(':hover'))
+          close(item);
+      });
+      item.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape' && !menu.hasAttribute('hidden')) {
+          close(item, true);
+        }
+      });
+    });
+
+    nav.addEventListener('focusout', (event) => {
+      if (!nav.contains(event.relatedTarget as Node | null)) items.forEach((item) => close(item));
+    });
+    document.addEventListener('click', (event) => {
+      if (!nav.contains(event.target as Node)) items.forEach((item) => close(item));
+    });
+  });
+</script>

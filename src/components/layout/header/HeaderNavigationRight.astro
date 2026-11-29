@@ -1,0 +1,34 @@
+---
+import PrimaryNavigation from '@/components/navigation/PrimaryNavigation.astro';
+import PrimaryNavigationMobile from '@/components/navigation/PrimaryNavigationMobile.astro';
+import { routes } from '@/config/routes';
+import { settings } from '@/config/settings';
+---
+
+<div class="border-b border-content/10 bg-surface">
+  <div class="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
+    <div class="flex min-h-20 items-center justify-between gap-6 py-4">
+      <a
+        href={routes.home}
+        class="min-w-0 rounded-sm text-content-strong focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-link"
+      >
+        {settings.logo ? (
+          <img
+            src={settings.logo}
+            alt={settings.siteName}
+            class="max-h-14 w-auto max-w-48 object-contain object-left"
+          />
+        ) : (
+          <span class="flex flex-col gap-1">
+            <span class="font-display text-2xl leading-none font-bold tracking-tight">
+              {settings.siteName}
+            </span>
+            <span class="text-content-muted text-xs leading-snug">{settings.description}</span>
+          </span>
+        )}
+      </a>
+      <PrimaryNavigation />
+      <PrimaryNavigationMobile />
+    </div>
+  </div>
+</div>
