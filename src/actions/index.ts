@@ -1,2 +1,2 @@
-export const site = {
+export const server = {
 };
