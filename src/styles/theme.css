@@ -1,0 +1,5 @@
+@theme {
+  /* Fuentes globales */
+  --font-display: var(--font-display-family), system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-body: var(--font-body-family), system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
