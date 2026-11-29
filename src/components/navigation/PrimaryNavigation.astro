@@ -1,7 +1,43 @@
 ---
+import { navigation } from '@/config/navigation'
 ---
 <nav aria-label="Navegación principal" class="hidden lg:block" data-primary-navigation>
   <ul class="flex flex-wrap items-center justify-end gap-x-8 gap-y-3">    
+    {Object.values(navigation.header.desktopPrimary).map((item) => (
+      <li class="relative flex items-center py-2" data-navigation-item>
+        <a
+          href={item.route}
+          title={item.hint || undefined}
+          aria-current={Astro.url.pathname === item.route ? 'page' : undefined}
+          aria-expanded={
+            item.children && Object.keys(item.children).length > 0 ? 'false' : undefined
+          }
+          class="font-display text-sm font-semibold text-content-strong transition-colors hover:text-content-link focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-content-link aria-[current=page]:text-content-link"
+        >
+          {item.label}
+        </a>
+        {item.children && Object.keys(item.children).length > 0 && (
+          <>
+            <ul
+              hidden
+              class="absolute left-0 top-full z-20 min-w-48 max-w-[calc(100vw-2rem)] bg-surface p-2 shadow-lg"
+            >
+              {Object.values(item.children).map((child) => (
+                <li>
+                  <a
+                    href={child.route}
+                    title={child.hint || undefined}
+                    class="block rounded-sm px-3 py-2 text-sm text-content hover:bg-surface-soft focus-visible:outline-2 focus-visible:outline-content-link"
+                  >
+                    {child.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </li>
+    ))}
   </ul>
 </nav>
 

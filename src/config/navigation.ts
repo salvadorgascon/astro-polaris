@@ -1,10 +1,31 @@
+import type { NavigationLinks, NavigationMenu } from '@/config/types/navigation.types';
+import { routes } from '@/config/routes';
+
+const topLinks: NavigationLinks = {    
+};
+
+const desktopPrimaryLinks: NavigationMenu = {  
+  inicio: { 
+    label: "Inicio",
+    route: routes.inicio },
+};
+
+const mobilePrimaryLinks: NavigationMenu = {
+  inicio: { 
+    label: "Inicio",
+    route: routes.inicio },
+};
+
+const bottomLinks: NavigationLinks = {    
+};
+
 export const navigation = {  
-    top:{},
+    top: topLinks,
     header: {
-        desktopPrimary: {},
-        mobilePrimary: {},
+        desktopPrimary: desktopPrimaryLinks,
+        mobilePrimary: mobilePrimaryLinks,
     },
     footer: {},
-    bottom: {},
+    bottom: bottomLinks,
     
 } as const;

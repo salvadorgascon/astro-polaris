@@ -1,4 +1,5 @@
 ---
+import { navigation } from '@/config/navigation'
 ---
 
 <div class="lg:hidden" data-mobile-navigation>
@@ -30,7 +31,34 @@
     hidden
     class="absolute inset-x-0 z-20 mt-4 border-b border-content/10 bg-surface px-4 py-4 shadow-lg sm:px-6"
   >
-    <ul class="mx-auto flex max-w-7xl flex-col gap-1">      
+    <ul class="mx-auto flex max-w-7xl flex-col gap-1"> 
+      {Object.values(navigation.header.mobilePrimary).map((item) => (
+        <li>
+          <a
+            href={item.route}
+            title={item.hint || undefined}
+            aria-current={Astro.url.pathname === item.route ? 'page' : undefined}
+            class="font-display block rounded-sm px-3 py-3 text-base font-semibold text-content-strong hover:bg-surface-soft focus-visible:outline-2 focus-visible:outline-content-link aria-[current=page]:text-content-link"
+          >
+            {item.label}
+          </a>
+          {item.children && Object.keys(item.children).length > 0 && (
+            <ul class="ml-3 border-l border-content/20 pl-3">
+              {Object.values(item.children).map((child) => (
+                <li>
+                  <a
+                    href={child.route}
+                    title={child.hint || undefined}
+                    class="block rounded-sm px-3 py-2 text-sm text-content hover:bg-surface-soft focus-visible:outline-2 focus-visible:outline-content-link"
+                  >
+                    {child.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </li>
+      ))}   
     </ul>
   </nav>
 </div>
